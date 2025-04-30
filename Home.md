@@ -1,132 +1,179 @@
-Python roadmap from zero to hero:
+**3-Month Python Developer Roadmap (With Cloud, DSA, Docker, and Unix Focus)**
 
-✅ **3-Month Python Developer Roadmap**
-🗓️ **Month 1: Core Python + Foundational Data Structures**
-🎯 **Goal: Build fluency with Python syntax and core logic while understanding basic data handling.**
-Topics (Mimo lessons + DSA concepts):
+**Month 1: Core Python Foundations + Basic Data Structures**
 
-Variables, types, expressions
+Goals:
 
-Conditionals & loops
+* Understand Python syntax, variables, loops, and functions
 
-Lists, tuples, dictionaries, sets
+* Build confidence with basic problem solving
 
-Functions and scope
+* Start working with core data structures
 
-Basic Algorithms:
-
-Linear search
-
-Max/min in a list
-
-Reversing strings/lists
-
-Basic sorting (selection, bubble)
-
-Skill-Check Projects:
-
-Number guessing game
-
-Budget tracker using lists/dicts
-
-Simple student scorebook (CRUD in dictionary)
-
-Max/min finder in list
-
-Custom sort function using selection sort
-
-Tool exposure:
-
-Built-in len(), sorted(), enumerate(), zip()
-
-IDE practice with VSCode (optional)
-
-🗓️ **Month 2: Intermediate Logic + Classic DSA Patterns**
-🎯 **Goal: Start solving problems methodically and think in terms of efficiency.**
 Topics:
 
-File I/O
+1. Data types, variables, and expressions
 
-Exception handling
+2. Control flow: if, elif, else
 
-Modular code (import, from, as)
+3. Loops: for, while
 
-Key DSA Concepts:
+4. Functions and return values
 
-Stacks & Queues (simulate with lists)
+5. Lists, dictionaries, sets, and tuples
 
-Hash maps (dict)
+6. Projects / Practice:
 
-Nested lists (matrix)
+7. Number guessing game
 
-Two-pointer technique
+8. To-do list app (list/dict operations)
 
-Sliding window technique
+9. Budget tracker (with user input)
 
-Recursion basics
+10. Word counter (string manipulation)
 
-Skill-Check Projects:
+11. Max/min finder in a list
 
-Stack-based undo/redo simulation
+DSA Focus:
 
-Queue-based task scheduler
+Intro to arrays/lists and dictionaries
 
-File-based to-do list
+Linear search, counting frequency
 
-Word frequency counter
+Manual sorting (selection, bubble)
 
-Basic palindrome checker
+Tools Introduced:
 
-Recursive factorial or Fibonacci
+Python REPL / script runner
 
-Tools & Libraries:
+len(), range(), enumerate(), zip()
 
-collections (deque, Counter)
+Git & GitHub basics for version control
 
-time (to measure speed)
+Practice using terminal or VSCode terminal
 
-Continue Git/GitHub usage for versioning
+**Month 2: Intermediate Python + DSA Patterns + Unix CLI**
 
-🗓️ **Month 3: Object-Oriented Programming + More Algorithms + Dev Tools**
-🎯 **Goal: Combine logic, reusability, and structure in real apps. Apply algorithms in real workflows.**
+Goals:
+
+* Reinforce logic with real-world file handling and exceptions
+
+* Practice core DSA techniques and patterns
+
+* Begin working in Unix environments
+
 Topics:
 
-Classes, objects, __init__, methods
+1. File I/O (open, read, write)
 
-Inheritance, polymorphism
+2. Exception handling
 
-OOP design for modular code
+3. Modularization and imports
 
-Algorithm Practice:
+4. List comprehensions
 
-Binary search
+5. Working with nested lists and strings
 
-Merge sort / quicksort
+Projects / Practice:
 
-Hash map lookups
+File-based contact book
 
-String pattern matching
+Quiz game with scoring system
 
-Frequency problems
+Word frequency analyzer (file input)
 
-Simple graph concepts (BFS/DFS via recursion or queue)
+Basic CLI menu system
 
-Skill-Check Projects:
+Palindrome checker
+
+DSA Focus:
+
+Hash maps (dictionaries)
+
+Stacks & queues (with lists)
+
+Recursion (factorial, fibonacci)
+
+Two-pointer & sliding window techniques
+
+Unix Focus:
+
+File navigation (cd, ls, mkdir, etc.)
+
+Permissions (chmod, ls -l)
+
+File manipulation (cat, grep, tail, head)
+
+Running Python scripts in terminal
+
+Tools Introduced:
+
+collections module (Counter, deque)
+
+time module for benchmarking
+
+Continue GitHub project uploads
+
+**Month 3: OOP + Projects + Dev Tools + Cloud/Docker Intro**
+
+Goals:
+
+Learn to structure larger applications
+
+Apply DSA within OOP contexts
+
+Begin working with cloud and container basics
+
+Topics:
+
+1. Object-Oriented Programming
+
+2. Classes, objects, __init__, instance variables
+
+3. Inheritance and polymorphism
+
+4. Using external libraries (requests, argparse, os)
+
+Projects / Practice:
 
 Bank account system (OOP)
 
-Text-based RPG (class-driven logic)
+Text-based RPG or Inventory System
 
-File-based inventory manager
+Project with class hierarchy (e.g., vehicles, users, etc.)
 
-Leaderboard tracker with sorted insertion
+Python CLI tool using argparse
 
-Word ladder or path finder (basic graph-like logic)
+DSA Focus:
 
-Tools:
+Merge sort, quick sort
 
-pytest (start testing basics)
+Binary search
 
-argparse (for command-line interfaces)
+Graph intro (simple BFS/DFS via recursion or queue)
 
-Optional intro to virtualenv, pip, or requests
+Cloud/Docker/Kubernetes Intro:
+
+Set up AWS Free Tier or Azure account
+
+Launch and SSH into a virtual machine
+
+Use Python to interact with S3 or Blob storage (boto3 or Azure SDK)
+
+Create a simple Dockerfile for a Python app
+
+Build and run a Docker container locally
+
+Intro to Kubernetes (read YAML configs, understand pods/deployments)
+
+Tools Introduced:
+
+pip, virtualenv
+
+requests, argparse, os, sys
+
+pytest basics
+
+boto3 (AWS) or Azure SDK for Python
+
+Docker CLI basics
