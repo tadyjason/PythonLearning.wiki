@@ -55,6 +55,7 @@ Git & GitHub basics for version control
 
 Practice using terminal or VSCode terminal
 
+
 **Month 2: Intermediate Python + DSA Patterns + Unix CLI**
 
 Goals:
@@ -116,6 +117,7 @@ collections module (Counter, deque)
 time module for benchmarking
 
 Continue GitHub project uploads
+
 
 **Month 3: OOP + Projects + Dev Tools + Cloud/Docker Intro**
 
